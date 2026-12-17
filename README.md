@@ -1,6 +1,6 @@
 # Awesome-Developer-Command-Line-Interface
 
-# Top Developer Command-Line Interface Ecosystem
+## Top Developer Command-Line Interface Ecosystem
 
 **Curated List of SaaS/Cloud Platform CLIs & Open-Source GitHub Projects**  
 *Focused on Cloud Infrastructure CLIs, Data & Lakehouse CLIs, Open-Source IaC Engines, Git/Kubernetes TUIs & Terminal Productivity*  
