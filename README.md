@@ -52,94 +52,94 @@ The global cloud infrastructure, data platform, and developer tooling market—w
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[fzf](https://github.com/junegunn/fzf)** [![GitHub stars](https://img.shields.io/github/stars/junegunn/fzf?style=social&color=white)](https://github.com/junegunn/fzf/stargazers)  
+- **[fzf](https://github.com/junegunn/fzf)** [![GitHub_Stars](https://img.shields.io/github/stars/junegunn/fzf?style=social&color=white)](https://github.com/junegunn/fzf/stargazers)  
   General-purpose command-line fuzzy finder written in Go for interactively filtering files, shell history, Git commits, cloud profiles, and Kubernetes pods.
 
-- **[lazygit](https://github.com/jesseduffield/lazygit)** [![GitHub stars](https://img.shields.io/github/stars/jesseduffield/lazygit?style=social&color=white)](https://github.com/jesseduffield/lazygit/stargazers)  
+- **[lazygit](https://github.com/jesseduffield/lazygit)** [![GitHub_Stars](https://img.shields.io/github/stars/jesseduffield/lazygit?style=social&color=white)](https://github.com/jesseduffield/lazygit/stargazers)  
   Intuitive Terminal User Interface (TUI) for Git written in Go enabling fast interactive staging, hunk selection, rebasing, conflict resolution, and branch management.
 
-- **[act](https://github.com/nektos/act)** [![GitHub stars](https://img.shields.io/github/stars/nektos/act?style=social&color=white)](https://github.com/nektos/act/stargazers)  
+- **[act](https://github.com/nektos/act)** [![GitHub_Stars](https://img.shields.io/github/stars/nektos/act?style=social&color=white)](https://github.com/nektos/act/stargazers)  
   Run your GitHub Actions workflows locally using Docker for rapid CI/CD testing and feedback without pushing commits.
 
-- **[ripgrep (`rg`)](https://github.com/BurntSushi/ripgrep)** [![GitHub stars](https://img.shields.io/github/stars/BurntSushi/ripgrep?style=social&color=white)](https://github.com/BurntSushi/ripgrep/stargazers)  
+- **[ripgrep (`rg`)](https://github.com/BurntSushi/ripgrep)** [![GitHub_Stars](https://img.shields.io/github/stars/BurntSushi/ripgrep?style=social&color=white)](https://github.com/BurntSushi/ripgrep/stargazers)  
   Blazing-fast recursive text search CLI written in Rust that respects `.gitignore` rules and searches massive codebases orders of magnitude faster than `grep`.
 
-- **[LocalStack CLI](https://github.com/localstack/localstack)** [![GitHub stars](https://img.shields.io/github/stars/localstack/localstack?style=social&color=white)](https://github.com/localstack/localstack/stargazers)  
+- **[LocalStack CLI](https://github.com/localstack/localstack)** [![GitHub_Stars](https://img.shields.io/github/stars/localstack/localstack?style=social&color=white)](https://github.com/localstack/localstack/stargazers)  
   Open-source cloud service emulator providing a complete local AWS environment (S3, Lambda, DynamoDB, SQS, IAM) controllable via `awslocal` and standard IaC CLIs.
 
-- **[bat](https://github.com/sharkdp/bat)** [![GitHub stars](https://img.shields.io/github/stars/sharkdp/bat?style=social&color=white)](https://github.com/sharkdp/bat/stargazers)  
+- **[bat](https://github.com/sharkdp/bat)** [![GitHub_Stars](https://img.shields.io/github/stars/sharkdp/bat?style=social&color=white)](https://github.com/sharkdp/bat/stargazers)  
   Modern Rust replacement for `cat` featuring syntax highlighting, Git integration, and automatic paging.
 
-- **[Starship](https://github.com/starship/starship)** [![GitHub stars](https://img.shields.io/github/stars/starship/starship?style=social&color=white)](https://github.com/starship/starship/stargazers)  
+- **[Starship](https://github.com/starship/starship)** [![GitHub_Stars](https://img.shields.io/github/stars/starship/starship?style=social&color=white)](https://github.com/starship/starship/stargazers)  
   Minimal, ultra-fast, cross-shell prompt written in Rust displaying active Git branch, cloud profiles (AWS/GCP/Azure), Kubernetes context, and language runtimes.
 
-- **[dive](https://github.com/wagoodman/dive)** [![GitHub stars](https://img.shields.io/github/stars/wagoodman/dive?style=social&color=white)](https://github.com/wagoodman/dive/stargazers)  
+- **[dive](https://github.com/wagoodman/dive)** [![GitHub_Stars](https://img.shields.io/github/stars/wagoodman/dive?style=social&color=white)](https://github.com/wagoodman/dive/stargazers)  
   Interactive terminal tool for exploring Docker images, inspecting layer contents, and discovering ways to shrink image size.
 
-- **[lazydocker](https://github.com/jesseduffield/lazydocker)** [![GitHub stars](https://img.shields.io/github/stars/jesseduffield/lazydocker?style=social&color=white)](https://github.com/jesseduffield/lazydocker/stargazers)  
+- **[lazydocker](https://github.com/jesseduffield/lazydocker)** [![GitHub_Stars](https://img.shields.io/github/stars/jesseduffield/lazydocker?style=social&color=white)](https://github.com/jesseduffield/lazydocker/stargazers)  
   Terminal User Interface (TUI) for Docker and Docker Compose allowing developers to monitor container metrics, tail logs, and restart services with single-key shortcuts.
 
-- **[GitHub CLI (`gh`)](https://github.com/cli/cli)** [![GitHub stars](https://img.shields.io/github/stars/cli/cli?style=social&color=white)](https://github.com/cli/cli/stargazers)  
+- **[GitHub CLI (`gh`)](https://github.com/cli/cli)** [![GitHub_Stars](https://img.shields.io/github/stars/cli/cli?style=social&color=white)](https://github.com/cli/cli/stargazers)  
   Official open-source GitHub command-line tool for managing pull requests, issues, Actions runs, gists, and releases from the terminal.
 
-- **[DuckDB CLI](https://github.com/duckdb/duckdb)** [![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
+- **[DuckDB CLI](https://github.com/duckdb/duckdb)** [![GitHub_Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
   Zero-dependency, single-binary interactive analytical SQL shell capable of querying Parquet, CSV, JSON, Iceberg, and remote S3/GCS buckets directly from the terminal.
 
-- **[zoxide](https://github.com/ajeetdsouza/zoxide)** [![GitHub stars](https://img.shields.io/github/stars/ajeetdsouza/zoxide?style=social&color=white)](https://github.com/ajeetdsouza/zoxide/stargazers)  
+- **[zoxide](https://github.com/ajeetdsouza/zoxide)** [![GitHub_Stars](https://img.shields.io/github/stars/ajeetdsouza/zoxide?style=social&color=white)](https://github.com/ajeetdsouza/zoxide/stargazers)  
   Smarter `cd` command written in Rust that learns your most frequently used directories and lets you jump to them in a few keystrokes.
 
-- **[just](https://github.com/casey/just)** [![GitHub stars](https://img.shields.io/github/stars/casey/just?style=social&color=white)](https://github.com/casey/just/stargazers)  
+- **[just](https://github.com/casey/just)** [![GitHub_Stars](https://img.shields.io/github/stars/casey/just?style=social&color=white)](https://github.com/casey/just/stargazers)  
   Handy command runner written in Rust designed as a clean, modern alternative to `make` for organizing project-specific CLI recipes and automation tasks.
 
-- **[jq](https://github.com/jqlang/jq)** [![GitHub stars](https://img.shields.io/github/stars/jqlang/jq?style=social&color=white)](https://github.com/jqlang/jq/stargazers)  
+- **[jq](https://github.com/jqlang/jq)** [![GitHub_Stars](https://img.shields.io/github/stars/jqlang/jq?style=social&color=white)](https://github.com/jqlang/jq/stargazers)  
   Indispensable open-source command-line processor for slicing, filtering, mapping, and transforming JSON payloads in cloud and CI/CD scripts.
 
-- **[k9s](https://github.com/derailed/k9s)** [![GitHub stars](https://img.shields.io/github/stars/derailed/k9s?style=social&color=white)](https://github.com/derailed/k9s/stargazers)  
+- **[k9s](https://github.com/derailed/k9s)** [![GitHub_Stars](https://img.shields.io/github/stars/derailed/k9s?style=social&color=white)](https://github.com/derailed/k9s/stargazers)  
   Full-featured Terminal User Interface (TUI) for managing Kubernetes clusters, streaming pod logs, port-forwarding, and troubleshooting workloads in real time.
 
-- **[Atuin](https://github.com/atuinsh/atuin)** [![GitHub stars](https://img.shields.io/github/stars/atuinsh/atuin?style=social&color=white)](https://github.com/atuinsh/atuin/stargazers)  
+- **[Atuin](https://github.com/atuinsh/atuin)** [![GitHub_Stars](https://img.shields.io/github/stars/atuinsh/atuin?style=social&color=white)](https://github.com/atuinsh/atuin/stargazers)  
   Modern shell history manager written in Rust replacing plain-text history files with an SQLite database, contextual search, and optional end-to-end encrypted sync.
 
-- **[OpenTofu CLI](https://github.com/opentofu/opentofu)** [![GitHub stars](https://img.shields.io/github/stars/opentofu/opentofu?style=social&color=white)](https://github.com/opentofu/opentofu/stargazers)  
+- **[OpenTofu CLI](https://github.com/opentofu/opentofu)** [![GitHub_Stars](https://img.shields.io/github/stars/opentofu/opentofu?style=social&color=white)](https://github.com/opentofu/opentofu/stargazers)  
   Open-source, Linux Foundation-backed fork of Terraform providing drop-in CLI compatibility, state encryption, and community-driven Infrastructure-as-Code orchestration.
 
-- **[Helm](https://github.com/helm/helm)** [![GitHub stars](https://img.shields.io/github/stars/helm/helm?style=social&color=white)](https://github.com/helm/helm/stargazers)  
+- **[Helm](https://github.com/helm/helm)** [![GitHub_Stars](https://img.shields.io/github/stars/helm/helm?style=social&color=white)](https://github.com/helm/helm/stargazers)  
   The Kubernetes package manager CLI for defining, installing, and upgrading even the most complex Kubernetes applications via Helm charts.
 
-- **[gum](https://github.com/charmbracelet/gum)** [![GitHub stars](https://img.shields.io/github/stars/charmbracelet/gum?style=social&color=white)](https://github.com/charmbracelet/gum/stargazers)  
+- **[gum](https://github.com/charmbracelet/gum)** [![GitHub_Stars](https://img.shields.io/github/stars/charmbracelet/gum?style=social&color=white)](https://github.com/charmbracelet/gum/stargazers)  
   A tool for glamorous shell scripts, allowing you to add interactive prompts, spinners, tables, and styled output to bash/zsh scripts.
 
-- **[eza](https://github.com/eza-community/eza)** [![GitHub stars](https://img.shields.io/github/stars/eza-community/eza?style=social&color=white)](https://github.com/eza-community/eza/stargazers)  
+- **[eza](https://github.com/eza-community/eza)** [![GitHub_Stars](https://img.shields.io/github/stars/eza-community/eza?style=social&color=white)](https://github.com/eza-community/eza/stargazers)  
   Modern, maintained replacement for `ls` written in Rust featuring colorized output, Git status integration, and tree views.
 
-- **[yq](https://github.com/mikefarah/yq)** [![GitHub stars](https://img.shields.io/github/stars/mikefarah/yq?style=social&color=white)](https://github.com/mikefarah/yq/stargazers)  
+- **[yq](https://github.com/mikefarah/yq)** [![GitHub_Stars](https://img.shields.io/github/stars/mikefarah/yq?style=social&color=white)](https://github.com/mikefarah/yq/stargazers)  
   Lightweight and portable command-line YAML, JSON, and XML processor written in Go, designed for Kubernetes manifests and CI/CD configs.
 
-- **[direnv](https://github.com/direnv/direnv)** [![GitHub stars](https://img.shields.io/github/stars/direnv/direnv?style=social&color=white)](https://github.com/direnv/direnv/stargazers)  
+- **[direnv](https://github.com/direnv/direnv)** [![GitHub_Stars](https://img.shields.io/github/stars/direnv/direnv?style=social&color=white)](https://github.com/direnv/direnv/stargazers)  
   Shell extension that automatically loads and unloads directory-specific environment variables (`.envrc`) and cloud credentials as you navigate projects.
 
-- **[dbt Core CLI (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+- **[dbt Core CLI (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub_Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
   Flagship open-source analytics engineering CLI enabling data teams to run modular SQL/Python transformations, automated data quality tests, and documentation builds locally or in CI/CD.
 
-- **[Redpanda CLI (`rpk`)](https://github.com/redpanda-data/redpanda)** [![GitHub stars](https://img.shields.io/github/stars/redpanda-data/redpanda?style=social&color=white)](https://github.com/redpanda-data/redpanda/stargazers)  
+- **[Redpanda CLI (`rpk`)](https://github.com/redpanda-data/redpanda)** [![GitHub_Stars](https://img.shields.io/github/stars/redpanda-data/redpanda?style=social&color=white)](https://github.com/redpanda-data/redpanda/stargazers)  
   All-in-one developer CLI for managing Redpanda and Kafka-compatible clusters, producing/consuming messages, inspecting consumer lag, and running local single-binary brokers.
 
-- **[usql](https://github.com/xo/usql)** [![GitHub stars](https://img.shields.io/github/stars/xo/usql?style=social&color=white)](https://github.com/xo/usql/stargazers)  
+- **[usql](https://github.com/xo/usql)** [![GitHub_Stars](https://img.shields.io/github/stars/xo/usql?style=social&color=white)](https://github.com/xo/usql/stargazers)  
   Universal command-line SQL client supporting PostgreSQL, MySQL, SQLite, Oracle, SQL Server, and Snowflake in a single binary.
 
-- **[xh](https://github.com/ducaale/xh)** [![GitHub stars](https://img.shields.io/github/stars/ducaale/xh?style=social&color=white)](https://github.com/ducaale/xh/stargazers)  
+- **[xh](https://github.com/ducaale/xh)** [![GitHub_Stars](https://img.shields.io/github/stars/ducaale/xh?style=social&color=white)](https://github.com/ducaale/xh/stargazers)  
   Fast, friendly HTTP client CLI written in Rust for testing REST and GraphQL APIs with expressive syntax and colorized JSON output.
 
-- **[Harlequin](https://github.com/tconbeer/harlequin)** [![GitHub stars](https://img.shields.io/github/stars/tconbeer/harlequin?style=social&color=white)](https://github.com/tconbeer/harlequin/stargazers)  
+- **[Harlequin](https://github.com/tconbeer/harlequin)** [![GitHub_Stars](https://img.shields.io/github/stars/tconbeer/harlequin?style=social&color=white)](https://github.com/tconbeer/harlequin/stargazers)  
   Fast, extensible SQL IDE for your terminal built with Textual, supporting DuckDB, SQLite, PostgreSQL, MySQL, Snowflake, and BigQuery with an integrated data catalog.
 
-- **[dlt CLI (`dlt-hub/dlt`)](https://github.com/dlt-hub/dlt)** [![GitHub stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
+- **[dlt CLI (`dlt-hub/dlt`)](https://github.com/dlt-hub/dlt)** [![GitHub_Stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
   Open-source Python-first declarative data ingestion CLI for extracting, normalizing, and loading API and database data into warehouses.
 
-- **[kcat (formerly kafkacat)](https://github.com/edenhill/kcat)** [![GitHub stars](https://img.shields.io/github/stars/edenhill/kcat?style=social&color=white)](https://github.com/edenhill/kcat/stargazers)  
+- **[kcat (formerly kafkacat)](https://github.com/edenhill/kcat)** [![GitHub_Stars](https://img.shields.io/github/stars/edenhill/kcat?style=social&color=white)](https://github.com/edenhill/kcat/stargazers)  
   Fast, lightweight open-source command-line producer, consumer, and metadata inspection tool for Apache Kafka and Redpanda clusters.
 
-- **[SQLMesh CLI](https://github.com/TobikoData/sqlmesh)** [![GitHub stars](https://img.shields.io/github/stars/TobikoData/sqlmesh?style=social&color=white)](https://github.com/TobikoData/sqlmesh/stargazers)  
+- **[SQLMesh CLI](https://github.com/TobikoData/sqlmesh)** [![GitHub_Stars](https://img.shields.io/github/stars/TobikoData/sqlmesh?style=social&color=white)](https://github.com/TobikoData/sqlmesh/stargazers)  
   Next-generation open-source data transformation CLI offering virtual data environments, stateful incremental execution, unit testing, and multi-dialect SQL transpilation.
 
 ## 📈 Star History
